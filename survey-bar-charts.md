@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+`<!DOCTYPE html>
 <meta charset="utf-8">
 <head>
 <title>Do You Use Your Phone Bar Chart</title> 
@@ -211,4 +211,4 @@ legend.append('text')
 
 </script>
 
-</body
+</body`
